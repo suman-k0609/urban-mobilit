@@ -1,0 +1,5 @@
+Model,R2,MAE,RMSE
+Historical-mean baseline,-0.0,0.174,0.231
+Linear regression,0.718,0.098,0.123
+Random forest,0.889,0.058,0.077
+HistGradientBoosting (proposed),0.89,0.058,0.077

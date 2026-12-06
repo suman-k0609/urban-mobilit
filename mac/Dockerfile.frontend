@@ -1,0 +1,19 @@
+# Dockerfile for Frontend (Vite + React 19)
+FROM node:20-alpine
+
+WORKDIR /app
+
+# Copy dependency manifests
+COPY package*.json ./
+
+# Install dependencies cleanly inside the container
+RUN npm install
+
+# Copy application code
+COPY . .
+
+EXPOSE 5173
+
+# Host on 0.0.0.0 for Docker networking
+CMD ["npm", "run", "dev", "--", "--host", "0.0.0.0", "--port", "5173"]
+

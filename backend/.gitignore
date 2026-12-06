@@ -1,0 +1,36 @@
+# ── Environment & Secrets ────────────────────────────────────────────
+.env
+*.env
+*.env.*
+!.env.example
+
+# ── Python ───────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+wheels/
+*.whl
+pip-*.json
+
+# ── Virtual Environments ─────────────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# ── Test / Debug artifacts ───────────────────────────────────────────
+*.log
+*.db
+*.sqlite3
+
+# ── IDE ──────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp

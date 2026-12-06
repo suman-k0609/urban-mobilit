@@ -1,0 +1,49 @@
+{
+  "dataset": "Synthetic rule-generated records",
+  "n_samples": 5000,
+  "n_train": 4000,
+  "n_test": 1000,
+  "split_seed": 42,
+  "target": "delay_multiplier",
+  "features": [
+    "hour_of_day",
+    "day_of_week",
+    "is_weekend",
+    "is_rush_hour",
+    "distance_km",
+    "free_flow_duration_min",
+    "urban_density_index"
+  ],
+  "rf_trees": 100,
+  "models": [
+    {
+      "name": "Historical-mean baseline",
+      "proposed": false,
+      "r2": -0.0,
+      "mae": 0.174,
+      "rmse": 0.231
+    },
+    {
+      "name": "Linear regression",
+      "proposed": false,
+      "r2": 0.718,
+      "mae": 0.098,
+      "rmse": 0.123
+    },
+    {
+      "name": "Random forest",
+      "proposed": false,
+      "r2": 0.889,
+      "mae": 0.058,
+      "rmse": 0.077
+    },
+    {
+      "name": "HistGradientBoosting (proposed)",
+      "proposed": true,
+      "r2": 0.89,
+      "mae": 0.058,
+      "rmse": 0.077
+    }
+  ],
+  "note": "Held-out synthetic split. The targets come from the same rules the models learn, so these values measure recovery of the generator, not forecasting accuracy on real traffic."
+}
